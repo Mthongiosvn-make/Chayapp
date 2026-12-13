@@ -1,0 +1,761 @@
+[
+  {
+    "id": 1,
+    "name": "Dị Tật Aim Head",
+    "mode": "ios",
+    "fields": []
+  },
+  {
+    "id": 2,
+    "name": "AimDrag Cân Cap USP",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "p2AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P2",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "p2AntFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p2AntMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "fx",
+        "kind": "number",
+        "label": "Nữ · position.x",
+        "default": "-0.23",
+        "step": 0.01
+      },
+      {
+        "id": "fz",
+        "kind": "number",
+        "label": "Nữ · position.z",
+        "default": "-0.01",
+        "step": 0.01
+      },
+      {
+        "id": "mx",
+        "kind": "number",
+        "label": "Nam · position.x",
+        "default": "-0.3133402466773987",
+        "step": 0.01
+      },
+      {
+        "id": "p2AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P2",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p2AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P2",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      },
+      {
+        "id": "sc",
+        "kind": "number",
+        "label": "scale (x âm)",
+        "default": "1.5555556",
+        "step": 0.01
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Aimlock Đỉnh Đầu",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "aimFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "aimMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p5AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P5",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "aimToeScale",
+        "kind": "number",
+        "label": "bone_LeftToe · scale",
+        "default": "1.5",
+        "step": 0.01
+      },
+      {
+        "id": "aimToeX",
+        "kind": "number",
+        "label": "bone_LeftToe · position.x",
+        "default": "-0.3850825",
+        "step": 0.01
+      },
+      {
+        "id": "aimToeY",
+        "kind": "number",
+        "label": "bone_LeftToe · position.y",
+        "default": "-0.0746385",
+        "step": 0.01
+      },
+      {
+        "id": "p5AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P5",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p5AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P5",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Antena Tay (Cột sóng)",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "antenaFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "antenaMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p6AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P6",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p6AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P6",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p6AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P6",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Aimlock Body 90%",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "bodyFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "bodyMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p7AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P7",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "bodyFemaleScale",
+        "kind": "number",
+        "label": "Nữ · scale thân",
+        "default": "1.500000",
+        "step": 0.01
+      },
+      {
+        "id": "bodyMaleScale",
+        "kind": "number",
+        "label": "Nam · scale thân",
+        "default": "1.555556",
+        "step": 0.01
+      },
+      {
+        "id": "bodyPosX",
+        "kind": "number",
+        "label": "Tọa độ ngực (position.x)",
+        "default": "-0.0446",
+        "step": 0.01
+      },
+      {
+        "id": "bodyPosY",
+        "kind": "number",
+        "label": "Tọa độ ngực (position.y)",
+        "default": "-0.0039",
+        "step": 0.01
+      },
+      {
+        "id": "p7AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P7",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p7AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P7",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Aimlock Cổ (Neck Lock)",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "neckFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "neckMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p8AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P8",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "neckPosX",
+        "kind": "number",
+        "label": "Tọa độ cổ (position.x)",
+        "default": "-0.244620",
+        "step": 0.01
+      },
+      {
+        "id": "neckScale",
+        "kind": "number",
+        "label": "Scale vùng cổ",
+        "default": "1.5",
+        "step": 0.01
+      },
+      {
+        "id": "p8AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P8",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p8AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P8",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Magic Bullet (Hitbox Siêu To)",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "magicFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "magicMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p9AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P9",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "magicPosX",
+        "kind": "number",
+        "label": "Tọa độ tâm hitbox (position.x)",
+        "default": "-0.2000",
+        "step": 0.01
+      },
+      {
+        "id": "magicScale",
+        "kind": "number",
+        "label": "Scale hitbox khổng lồ",
+        "default": "3.00",
+        "step": 0.01
+      },
+      {
+        "id": "p9AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P9",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p9AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P9",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Aim Cằm Face Lock",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "faceFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "faceMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p10AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P10",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "facePosX",
+        "kind": "number",
+        "label": "Tọa độ cằm (position.x)",
+        "default": "-0.3100",
+        "step": 0.01
+      },
+      {
+        "id": "faceScale",
+        "kind": "number",
+        "label": "Scale vùng cằm/mặt",
+        "default": "1.80",
+        "step": 0.01
+      },
+      {
+        "id": "p10AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P10",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p10AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P10",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Aim Kín / Chống Tố Cáo",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "legitFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "legitMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p11AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P11",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "legitPosX",
+        "kind": "number",
+        "label": "Tọa độ ngực trên (position.x)",
+        "default": "-0.1800",
+        "step": 0.01
+      },
+      {
+        "id": "legitScale",
+        "kind": "number",
+        "label": "Scale nhẹ (tự nhiên)",
+        "default": "1.25",
+        "step": 0.01
+      },
+      {
+        "id": "p11AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P11",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p11AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P11",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Combo Antena + Aimlock Cổ",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "comboFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "comboMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "p12AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P12",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "comboPosX",
+        "kind": "number",
+        "label": "Tọa độ cổ (position.x)",
+        "default": "-0.244620",
+        "step": 0.01
+      },
+      {
+        "id": "comboScale",
+        "kind": "number",
+        "label": "Scale vùng cổ",
+        "default": "1.50",
+        "step": 0.01
+      },
+      {
+        "id": "p12AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P12",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p12AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P12",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Studio Aim Tự Do (Custom)",
+    "mode": "ios",
+    "fields": [
+      {
+        "id": "custFemale",
+        "kind": "toggle",
+        "label": "Mesh nữ",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "custMale",
+        "kind": "toggle",
+        "label": "Mesh nam",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "custToe",
+        "kind": "toggle",
+        "label": "Bật kéo chân",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "p13AntEnabled",
+        "kind": "toggle",
+        "label": "Bật Antena Tay · P13",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "custPosX",
+        "kind": "number",
+        "label": "Tọa độ Aim (position.x) [thân: −0.04 | cổ: −0.24 | cằm: −0.31 | đầu: −0.38]",
+        "default": "-0.244620",
+        "step": 0.01
+      },
+      {
+        "id": "custScale",
+        "kind": "number",
+        "label": "Tỉ lệ Scale hitbox [1.0x - 5.0x]",
+        "default": "1.50",
+        "step": 0.01
+      },
+      {
+        "id": "p13AntHeight",
+        "kind": "number",
+        "label": "Chiều dài Antena Tay · P13",
+        "default": "350.0",
+        "min": 1.0,
+        "max": 5000.0,
+        "step": 10.0
+      },
+      {
+        "id": "p13AntThick",
+        "kind": "number",
+        "label": "Độ dày Antena Tay · P13",
+        "default": "1.00",
+        "min": 0.1,
+        "max": 20.0,
+        "step": 0.1
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Định vị Súng & Keo (X-Ray)",
+    "mode": "adr",
+    "fields": [
+      {
+        "id": "tDim",
+        "kind": "color",
+        "label": "Màu Keo (_DimColor)",
+        "default": "#A1A1AA"
+      },
+      {
+        "id": "tLine",
+        "kind": "color",
+        "label": "Màu viền súng (_OutLineColor)",
+        "default": "#D4D4D8"
+      },
+      {
+        "id": "tXray",
+        "kind": "color",
+        "label": "Màu súng (_XRayColor)",
+        "default": "#FFFFFF"
+      },
+      {
+        "id": "rAlpha",
+        "kind": "number",
+        "label": "Độ đục màu súng (alpha)",
+        "default": "1",
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.05
+      },
+      {
+        "id": "rWidth",
+        "kind": "number",
+        "label": "Độ dày viền (_OutLineWidth)",
+        "default": "4",
+        "min": 0.0,
+        "max": 20.0,
+        "step": 0.5
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Định vị Nhân vật (Hologram)",
+    "mode": "adr",
+    "fields": [
+      {
+        "id": "kGlitch",
+        "kind": "toggle",
+        "label": "Nhiễu / giật (_LineAndGlitch)",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "kLine",
+        "kind": "toggle",
+        "label": "Đường quét ngang (_Line)",
+        "default": "",
+        "on": false
+      },
+      {
+        "id": "kXray",
+        "kind": "toggle",
+        "label": "Xuyên tường (zTest = Always)",
+        "default": "",
+        "on": true
+      },
+      {
+        "id": "tRim",
+        "kind": "color",
+        "label": "Màu viền bao quanh (_RimColor)",
+        "default": "#E4E4E7"
+      },
+      {
+        "id": "tScan",
+        "kind": "color",
+        "label": "Màu quét (_ScanColor)",
+        "default": "#000000"
+      },
+      {
+        "id": "tTint",
+        "kind": "color",
+        "label": "Màu phủ nhân vật (_TintColor)",
+        "default": "#FFFFFF"
+      },
+      {
+        "id": "rHoloRimW",
+        "kind": "number",
+        "label": "Độ dày viền nhân vật (_RimPower)",
+        "default": "2.5",
+        "min": 0.5,
+        "max": 10.0,
+        "step": 0.1
+      },
+      {
+        "id": "rRimA",
+        "kind": "number",
+        "label": "Cường độ sáng viền (_RimColor.a)",
+        "default": "1",
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.01
+      },
+      {
+        "id": "rScanA",
+        "kind": "number",
+        "label": "Độ đậm dải quét (_ScanColor.a)",
+        "default": "0",
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.01
+      },
+      {
+        "id": "rTintA",
+        "kind": "number",
+        "label": "Độ đậm màu phủ (_TintColor.a)",
+        "default": "1",
+        "min": 0.0,
+        "max": 1.0,
+        "step": 0.01
+      }
+    ]
+  }
+]
